@@ -1,4 +1,4 @@
-Facebook
+##Facebook Replica Mugbook
 * Profiles
 * Friending
 * Comments/posting on each others’ walls
@@ -12,7 +12,7 @@ Facebook
 
 
 # MVP List
-facebook
+##Mugbook
 
 ### 1. Hosting on Heroku (05/28/2019)
 
