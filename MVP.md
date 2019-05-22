@@ -1,4 +1,4 @@
-## Facebook Replica Mugbook
+## Mugbook the Facebook Replica 
 * Profiles
 * Friending
 * Comments/posting on each others’ walls
