@@ -14,7 +14,8 @@
 | `created_at`      | datetime  | not null                  |
 | `updated_at`      | datetime  | not null                  |
 
-+ index on `username, unique: true`
++ index on `username, unique: true`// references
+ first and last name
 + index on `email, unique: true`
 + index on `session_token, unique: true`
   
@@ -51,7 +52,7 @@
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
-+ `post_id` references `projects`
++ `post_id` references `posts`
 + `user_id` references `users`
 + index on `[:user_id, :post_id]`
 
